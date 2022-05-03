@@ -1,4 +1,4 @@
-* Dataset Crawled from twitter: For Training (and hyperparameter optimization) --> OneDrive
+* Dataset Crawled from twitter: For Training --> OneDrive
 * Author's datasets:
   * training set: Not used for now (maybe for best model later) --> OneDrive
   * test set: For evaluation https://github.com/Humorloos/web_mining/blob/main/data/emoticon_paper/test.csv
