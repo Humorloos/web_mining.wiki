@@ -1,10 +1,12 @@
 * Onedrive datasets (crawled from twitter): For Training (and hyperparameter optimization)
-* Author's datasets: http://help.sentiment140.com/for-students
+* Author's datasets:
   * training set: Not used for now (maybe for best model later)
-  * test set: For evaluation
-* Reddit dataset: For evaluation (for generalization)
-* Manually labeled twitter set: For evaluation
+  * test set: For evaluation https://github.com/Humorloos/web_mining/blob/main/data/emoticon_paper/test.csv
+* (probably) Benchmark (e.g. SST-2): for evaluation (for comparison to SOTA models) https://paperswithcode.com/sota/sentiment-analysis-on-sst-2-binary
+* (maybe) Reddit dataset: For evaluation (for generalization) (to be generated)
+* (maybe) Manually labeled twitter set: for evaluation
+
 
 All models need to be provided
-* With lemmatizer: for conventional models
-* Without lemmatizer: for advanced models
+* with lemmatized texts: for conventional models
+* with raw texts: for advanced models
